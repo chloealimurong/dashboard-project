@@ -31,7 +31,7 @@ export function createLegend(container, { onToggle }) {
   }
 
   // the searched district outline stays visible whether the zoning layer is on or off
-  const selectedRow = legendRow(null, "Searched property's zoning district", 'legend-row--outline');
+  const selectedRow = legendRow(null, "Searched property's zoning district", 'legend-row-outline');
 
   legend.append(toggleLabel, hint, zoningRows, selectedRow);
   container.append(legend);

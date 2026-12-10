@@ -2,15 +2,13 @@
    Sizes are in rem against the browser's default (usually 16px), so user zoom settings are respected. */
 
 :root {
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-display: Didot, "Bodoni MT", "Bodoni 72", Georgia, serif;
-
+  --font-body: system-ui, -apple-system, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+  --font-display: didot, "Bodoni MT", "Bodoni 72", georgia, serif;
   --ink: #212529;
   --muted: #5c636a;
   --line: #ced4da;
   --surface: #fff;
   --surface-alt: #f1f3f5;
-
   --blue: #1971c2;
   --green: #2b8a3e;
   --green-bg: #d3f9d8;
@@ -24,7 +22,6 @@
   --orange: #d9480f;
   --orange-line: #ffa94d;
   --selected: #f1b6da;
-
   --radius: 0.5rem;
   --shadow: 0 1px 6px rgb(0 0 0 / 25%);
 }
@@ -274,7 +271,7 @@ button {
 }
 
 /* the searched district is drawn as an outline, so show it as one */
-.legend-row--outline .legend-swatch {
+.legend-row-outline .legend-swatch {
   box-sizing: border-box;
   border: 3px solid var(--selected);
 }
@@ -335,7 +332,7 @@ button {
   font-size: 0.92rem;
 }
 
-.report-note--muted {
+.report-note-muted {
   font-size: 0.85rem;
   color: var(--muted);
 }
@@ -380,13 +377,13 @@ button {
   border-radius: 999px;
 }
 
-.btn--primary {
+.btn-primary {
   color: #fff;
   background: var(--blue);
   border-color: var(--blue);
 }
 
-.btn--small {
+.btn-small {
   padding: 0.1rem 0.65rem;
   font-size: 0.8rem;
 }
@@ -427,12 +424,12 @@ button {
   border-radius: 999px;
 }
 
-.step-pill--current {
+.step-pill-current {
   color: #fff;
   background: var(--ink);
 }
 
-.step-pill--done {
+.step-pill-done {
   color: var(--green);
   background: var(--green-bg);
 }
@@ -446,7 +443,7 @@ button {
   margin: 0.5rem 0;
 }
 
-.check--skip {
+.check-skip {
   opacity: 0.5;
 }
 
@@ -464,17 +461,17 @@ button {
   border-radius: 50%;
 }
 
-.check--pass .check-icon {
+.check-pass .check-icon {
   color: var(--green);
   background: var(--green-bg);
 }
 
-.check--fail .check-icon {
+.check-fail .check-icon {
   color: var(--red);
   background: var(--red-bg);
 }
 
-.check--skip .check-icon {
+.check-skip .check-icon {
   color: var(--gray-light);
 }
 
@@ -506,27 +503,27 @@ button {
   border-radius: 0.4rem;
 }
 
-.banner--pass,
-.banner--yes {
+.banner-pass,
+.banner-yes {
   background: var(--green);
 }
 
-.banner--blocked,
-.banner--no {
+.banner-blocked,
+.banner-no {
   background: var(--red);
 }
 
-.banner--unknown {
+.banner-unknown {
   background: var(--gray);
 }
 
 /* yellow background needs dark text for contrast */
-.banner--pending {
+.banner-pending {
   color: var(--ink);
   background: var(--yellow);
 }
 
-.banner--result {
+.banner-result {
   padding: 0.65rem 0.75rem;
   margin: 0.4rem 0;
 }

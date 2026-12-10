@@ -27,7 +27,7 @@ export const hasSideRoom = (map) => map.getContainer().clientWidth >= 700;
 
 function button(text, onClick, { primary = false, disabled = false, small = false } = {}) {
   const b = el('button', text, { type: 'button', disabled });
-  b.className = ['btn', primary && 'btn--primary', small && 'btn--small'].filter(Boolean).join(' ');
+  b.className = ['btn', primary && 'btn-primary', small && 'btn-small'].filter(Boolean).join(' ');
   if (onClick && !disabled) b.addEventListener('click', onClick);
   return b;
 }
@@ -69,10 +69,10 @@ function stepper(state) {
 
     const pill = el('li', `${prefix} ${name}`, { className: 'step-pill' });
     if (current) {
-      pill.classList.add('step-pill--current');
+      pill.classList.add('step-pill-current');
       pill.setAttribute('aria-current', 'step');
     } else if (done) {
-      pill.classList.add('step-pill--done');
+      pill.classList.add('step-pill-done');
     }
     wrap.append(pill);
   });
@@ -80,7 +80,7 @@ function stepper(state) {
 }
 
 function checkRow(check, state, rerender) {
-  const row = el('div', null, { className: `check check--${check.status}` });
+  const row = el('div', null, { className: `check check-${check.status}` });
   const icon = el('div', STATUS_ICONS[check.status], { className: 'check-icon' });
   icon.setAttribute('aria-hidden', 'true');
 
@@ -152,7 +152,7 @@ function renderSpatial(box, state, rerender, go) {
     blocked: 'Stopped by a spatial check',
     unknown: 'Spatial check incomplete',
   };
-  const banner = el('div', null, { className: `banner banner--${spatial.outcome}` });
+  const banner = el('div', null, { className: `banner banner-${spatial.outcome}` });
   banner.append(el('strong', titles[spatial.outcome]), el('br'), spatial.reason);
   box.append(banner);
 
@@ -175,7 +175,7 @@ function renderAnswers(box, state, rerender, go) {
   if (state.historic) {
     box.append(
       el('p', 'Structure type and lot size are skipped for historic structures.', {
-        className: 'report-note report-note--muted',
+        className: 'report-note report-note-muted',
       }),
     );
   } else {
@@ -214,7 +214,7 @@ function sourcesFooter() {
   );
 
   const note = el('p', 'Historic status is confirmed by the Historical Commission during L&I review.', {
-    className: 'report-note report-note--muted',
+    className: 'report-note report-note-muted',
   });
 
   const details = el('details', null, { className: 'sources' });
@@ -234,7 +234,7 @@ function sourcesFooter() {
 function renderResult(box, state, rerender, go) {
   const r = evaluate(state);
 
-  const banner = el('div', null, { className: `banner banner--result banner--${r.status}` });
+  const banner = el('div', null, { className: `banner banner-result banner-${r.status}` });
   banner.setAttribute('role', 'status');
   banner.append(
     el('div', r.headline, { className: 'banner-headline' }),
